@@ -155,6 +155,9 @@ The agent will be able to access any project under `PROJECTS_PATH`.
 
 When the container logs report `All services started`, OpenHands is ready. Open [http://localhost:8000/canvas](http://localhost:8000/canvas).
 
+To build both Agent Server and Agent Canvas on openSUSE Leap 16.0, see the
+[openSUSE Docker build guide](docker/README.md).
+
 ### Option 3: With Multiple Docker Sandboxes
 
 Run each new conversation in its own Docker container, with its own Agent Server and tools. This is useful for running several agents concurrently. Canvas and the outer Agent Server run on your host and route conversation requests to the containers.
